@@ -17,4 +17,21 @@ In which she explained how the final goal of every human being is to be happy an
 The members of buddy4study came and explained how to participate in the SATYA scholarship program. They explained how  buddy4study is helping students so they can study without any financial pressure.
 ### ▪︎LECTURE BY DR. ARVIND DHINGRA
 Dr. Arvind Dhingra  gave a lecture in which interesting topics were discussed . He introduced all the actively working clubs in GNDEC to students. He also made students play interesting
+# Day3 
+### 4 August 2025
+
+### ▪︎SESSION BY CAUSMIC CLUB
+Miss Taranpreet Kaur started the session with the introduction  of  causmic club . She shared the pictures and information of the events organised by causmic club . She also shared the website and instagram handle of causmic club  and explained how students learn different skills in different  ways after joining causmic club for example students learn time management, socialising and also to handle responsibilities. 
+### ▪︎EXPERT LECTURE BY DR.PRIYA DARSHNI 
+Dr. Priya Darshni continued her lecture on Universal  Human Values 
+. She explained the meaning of excitement, also she explained how the needs of human body and human soul are different.
+# Day 4
+### 5 August 2025
+### ▪︎ INTRODUCTION  TO  C++
+College seniors give a lecture on the basics of C++ . They explained algorithms , pseudocode, flowchart.  They also explained variables and their type and how a code works .
+### ▪︎ EXPERT LECTURE BY MRS.SHAFFY MAKKKAR 
+Mrs. Shaffy Makkar explained the importance of millets in a diet . She explained how millets help in different kinds of diseases. She also explained the procedure to make  a prebiotic drink. 
+
+
+
 
